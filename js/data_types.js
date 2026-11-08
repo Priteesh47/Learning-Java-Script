@@ -53,6 +53,7 @@ Complex Data Types:
 
 // const n = String(Bu);
 // console.log(n, Bu); //seeing both of them together
+// + is also used to convert the type conversion.
 
 //Write the program that divides two numbers asking user for two no inputs.
 
@@ -62,3 +63,21 @@ const b = Number(prompt("Enter the second number"));
 const result = a / b;
 
 alert(`The result of the division between ${a} and ${b} is ${result}`);
+
+//Unary operators:
+let val = 1;
+val++; //increment operator : 2
+val += 1; // increment operator: 3
+// val--; //decrement operator
+
+console.log(val); //console-log prints the value but it doesnt auto increment
+
+// donot put the logics in the console.logs
+
+//if else statements pending
+
+//statements: two ways it could be processed first is if else second is switch case
+
+/*
+statement refers to conditional statements that are used to perform different actions based on different conditions. The if else statement is used to execute a block of code if a specified condition is true, and another block of code if the condition is false. The switch case statement is used to perform different actions based on different values of a variable or expression.
+*/
