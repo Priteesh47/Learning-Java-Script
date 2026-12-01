@@ -19,11 +19,11 @@
 
 //FUNCTION DECLARATION INITIALIZATION
 //INPUTS HERE ARE KNOWN AS PARAMETERS /ARGUMENTS
-function sum(num1, num2) {
-  //HERE NUM1 AND NUM2 IS PARAMETERIZED FUNCTIONS
-  const result = num1 + num2;
-  return result;
-}
+// function sum(num1, num2) {
+//   //HERE NUM1 AND NUM2 IS PARAMETERIZED FUNCTIONS
+//   const result = num1 + num2;
+//   return result;
+// }
 
 // //INPUT DATA FROM USER
 // const value1 = +prompt("Enter first number");
@@ -77,13 +77,13 @@ function sum(num1, num2) {
 
 //WAP AREA OF CIRCLE
 
-function area_of_circle(radius) {
-  return 3.14 * +radius * +radius;
-}
+// function area_of_circle(radius) {
+//   return 3.14 * +radius * +radius;
+// }
 
 //calling
 
-area_of_circle(5);
+// area_of_circle(5);
 
 // function perimeter_of_circle(radius) {
 //   const perimeter = 2 * 3.14 * radius;
@@ -95,6 +95,68 @@ area_of_circle(5);
 // const finalanswer = perimeter_of_circle(100);
 // alert(finalanswer);
 
-//ES6 FUNCTION
+//ES6 FUNCTION:
+// 1. Arrow function: prefer to use the ES6 FUNCTIONALITY IN YOUR CODE
 
-// NOW LEC 8
+//FUNCTION DEFINED
+// const sum = (num1, num2) => {
+//   const addition = num1 + num2;
+//   return addition;
+// };
+
+// //FUNCTION CALLED
+
+// console.log(sum(10, 9));
+
+// //2. DEFAULT FUNCTIONS: WHEN WE OPEN THE WEB THE PAGINATION ALWAYS BEGINS FROM THE 1 DEFAULT FUNCTION IS THE MAIN REASON
+
+// const pagination = (page) => {
+//   return `page_number ${page}`; //STRING LITERALS
+// };
+
+// console.log(pagination(2));
+
+// const paginations = (pana) => {
+//   return `page_number ${pana}`;
+// };
+
+// console.log(paginations(9));
+
+// const paginatiions = () => {
+//   return `page is ${paginatiions}`;
+// }; in arrow function detail is called below only
+
+// console.log(paginatiions(10));
+
+// const welcome = (user = "user") => {
+//   return `Welcome ${user}`;
+// };
+
+// console.log(welcome("raktim"));
+// console.log(welcome());
+
+// //PARAMETERIZED FUNCTION
+
+// const users = ({ user1, user2 = "user", user3 }) => {
+//   return `${user1}, ${user2}, ${user3}}`;
+// };
+
+// console.log(users({ user1: "r", user3: "m" }));
+
+//When we do targeted attack in that case parameterized function is the best
+
+//when we have more than 2 paramters or 2 use parameterized function
+
+//WAP TO CALCULATE VOLUME OF CUBOID F= L*B*h
+
+const volumeofcuboid = (length, breadth, height) => {
+  return length * breadth * height;
+};
+
+console.log(volumeofcuboid(10, 20, 30));
+
+const areaofcircle = (radius) => {
+  return 3.14 * radius * radius;
+};
+
+console.log(areaofcircle(10));
