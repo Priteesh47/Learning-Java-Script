@@ -160,3 +160,14 @@ const areaofcircle = (radius) => {
 };
 
 console.log(areaofcircle(10));
+
+//keep an eye on closure functions
+
+//5. IFES(immediately invoked functional expression)
+
+//wrapping an arrow function is IFES
+((a = 1) => {
+  console.log("IFES", a);
+})();
+
+//while creating application for first time i need to add data in that scneario use IIFE
