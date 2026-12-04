@@ -149,25 +149,66 @@
 
 //WAP TO CALCULATE VOLUME OF CUBOID F= L*B*h
 
-const volumeofcuboid = (length, breadth, height) => {
-  return length * breadth * height;
-};
+// const volumeofcuboid = (length, breadth, height) => {
+//   return length * breadth * height;
+// };
 
-console.log(volumeofcuboid(10, 20, 30));
+// console.log(volumeofcuboid(10, 20, 30));
 
-const areaofcircle = (radius) => {
-  return 3.14 * radius * radius;
-};
+// const areaofcircle = (radius) => {
+//   return 3.14 * radius * radius;
+// };
 
-console.log(areaofcircle(10));
+// console.log(areaofcircle(10));
 
-//keep an eye on closure functions
+// //keep an eye on closure functions
 
-//5. IFES(immediately invoked functional expression)
+// //5. IFES(immediately invoked functional expression)
 
-//wrapping an arrow function is IFES
-((a = 1) => {
-  console.log("IFES", a);
-})();
+// //wrapping an arrow function is IFES
+// ((a = 1) => {
+//   console.log("IFES", a);
+// })();
 
 //while creating application for first time i need to add data in that scneario use IIFE
+//Function can return primitve data type/complex data type/function
+//Closure functions: When we create function can that functions can be used in 4 places counter is used.
+
+//clousre gives function itself as output.
+
+// let count = 1;
+// const counter = () => {
+//   const increment = count + 1;
+//   return increment;
+// };
+
+// //DRY
+
+// console.log(counter);
+
+// const counter = () => {
+//   let count = 1;
+//   return () => {
+//     const increment = count++;
+//     return increment;
+//   };
+// };
+
+// const counterA = counter();
+// const counterB = counter();
+
+// console.log(counterA()); //DASHAIN DAYS LEFT
+// console.log(counterA());
+
+// console.log(counterB()); //TIHAR DAYS LEFT
+// console.log(counterB());
+
+// WHEN FINCTION IS DEIFNED AND CALL WE CANNOT SEE DATA FROM OUTSIDE MODIFY. BUT CAN MODIFY INSIDE
+//VARIABLE WHICH IS KEPT INSIDE THE FUNCTION AND TRACK: PRIVATE VARIABLE
+
+//TO BE A CLOSURE FUNCTION PRIVATE VARIABLE NEEDS TO BE THERE
+//CLOSURE FOR ENCAPSULATION DATA HIDING like for secret datas
+
+//Local Variables
+//Global Variables
+//Lexical scoping
